@@ -12,9 +12,9 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Informatics Engineering student** at the **State Polytechnic of Jember** (Class of 2021), specializing in **Artificial Intelligence**, **Computer Vision**, and **Deep Learning** technologies.
+I'm a passionate **Fresh Graduated Informatics Engineering** at the **State Polytechnic of Jember** (Class of 2021), specializing in **Artificial Intelligence**, **Computer Vision**, and **Deep Learning** technologies.
 
-- 🎓 **Current Focus**: Deep Learning Research
+- 🎓 **Current Focus**: Web Development
 - 🔬 **Specialization**: Backend Development, Computer Vision, Neural Networks & Machine Learning
 - 🧠 **Expertise**: From Classical ML to State-of-the-art Deep Learning and Backend Development
 - 🌐 **Interests**: Full-stack development, AI/ML, and cutting-edge tech
