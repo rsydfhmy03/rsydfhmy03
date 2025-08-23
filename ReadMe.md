@@ -1,7 +1,7 @@
 # Hello World! 👋 I'm Fahmy Rosyadi
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=800&color=00D9FF&background=FFFFFF00&center=true&vCenter=true&width=800&lines=Informatics+Engineering+Student;AI+%26+Computer+Vision+Developer;Deep+Learning+Specialist;Full+Stack+Developer;Problem+Solver+%26+Innovation+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=800&color=00D9FF&background=FFFFFF00&center=true&vCenter=true&width=800&lines=Fresh+Graduated+Informatics+Engineering;AI+%26+Computer+Vision+Developer;Deep+Learning+Specialist;Full+Stack+Developer;Problem+Solver+%26+Innovation+Builder" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Fresh Graduated Informatics Engineering** at the **State Polytechnic of Jember** (Class of 2021), specializing in **Artificial Intelligence**, **Computer Vision**, and **Deep Learning** technologies.
+I'm a **Fresh Graduated Informatics Engineering** at the **State Polytechnic of Jember** (Class of 2021), specializing in **Artificial Intelligence**, **Computer Vision**, and **Deep Learning** technologies.
 
 - 🎓 **Current Focus**: Web Development
 - 🔬 **Specialization**: Backend Development, Computer Vision, Neural Networks & Machine Learning
