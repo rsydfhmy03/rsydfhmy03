@@ -1,26 +1,24 @@
 # Hello World! 👋 I'm Fahmy Rosyadi
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=800&color=00D9FF&background=FFFFFF00&center=true&vCenter=true&width=800&lines=Fresh+Graduated+Informatics+Engineering;AI+%26+Computer+Vision+Developer;Deep+Learning+Specialist;Full+Stack+Developer;Problem+Solver+%26+Innovation+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=800&color=00D9FF&background=FFFFFF00&center=true&vCenter=true&width=800&lines=Fresh+Graduated+Informatics+Engineering;Fullstack+%26+Backend+Engineer;Generative+AI+%26+LLM+Integrator;Deep+Learning+Specialist;Problem+Solver+%26+Innovation+Builder" alt="Typing SVG" />
 </div>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
 </div>
 
- <!-- <img align="right" src="./gif.gif" style="width:400px; border-radius: 15px; box-shadow: 0 8px 32px rgba(0, 217, 255, 0.3);"/> -->
+ ## 🚀 About Me
 
-## 🚀 About Me
+I'm a **Fresh Graduated Informatics Engineering** at the **State Polytechnic of Jember** (Class of 2021) with a **3.87 GPA**, specializing in **Backend Development**, **Generative AI**, and **Deep Learning** technologies. I am also a Distinction Graduate of **Bangkit Academy 2024** in the Cloud Computing learning path.
 
-I'm a **Fresh Graduated Informatics Engineering** at the **State Polytechnic of Jember** (Class of 2021), specializing in **Artificial Intelligence**, **Computer Vision**, and **Deep Learning** technologies.
-
-- 🎓 **Current Focus**: Web Development
-- 🔬 **Specialization**: Frontend Development, Backend Development, Computer Vision, Neural Networks & Machine Learning
-- 🧠 **Expertise**: From Classical ML to State-of-the-art Deep Learning and Backend Development
-- 🌐 **Interests**: Full-stack development, AI/ML, and cutting-edge tech
-- 📚 **Learning**: Latest AI research papers and emerging technologies
-- 🎯 **Mission**: Building intelligent solutions that revolutionize industries
-- ⚡ **Philosophy**: Continuous learning and transforming ideas into reality
+- 🎓 **Current Focus**: Scalable Backend Architecture & AI Integration
+- 🔬 **Specialization**: Backend Development (Node.js/PHP), Computer Vision, Generative AI (LLMs), & Machine Learning
+- 🧠 **Expertise**: Bridging complex Backend Systems with smart AI endpoints, alongside state-of-the-art Deep Learning
+- 🌐 **Interests**: Full-stack development, Microservices, Cloud Server Management (Linux), and cutting-edge tech
+- 📚 **Learning**: Continuous exploration of backend performance optimization and Agentic AI workflows
+- 🎯 **Mission**: Building intelligent, robust solutions that revolutionize industries
+- ⚡ **Philosophy**: Code is like a muscle; continuous learning and progressive overload build the strongest systems.
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=rsydfhmy03&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
@@ -44,9 +42,6 @@ I'm a **Fresh Graduated Informatics Engineering** at the **State Polytechnic of 
 
 ## 🤖 AI & Machine Learning Expertise
 
-<!-- <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
-</div> -->
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
 </div>
@@ -63,7 +58,6 @@ I'm a **Fresh Graduated Informatics Engineering** at the **State Polytechnic of 
 - 🔸 **Recurrent Neural Networks (RNN/LSTM/GRU)** - Sequential data processing
 - 🔸 **Transfer Learning** - Leveraging pre-trained models (ResNet, VGG, EfficientNet)
 - 🔸 **Support Vector Machines (SVM)** - Classical ML for classification & regression
-t
 
 ### **👁️ Computer Vision Mastery**
 ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
@@ -77,6 +71,14 @@ t
 - 🔸 **Image Segmentation** - Semantic & instance segmentation
 - 🔸 **Face Recognition** - Advanced facial analysis systems
 
+### **🚀 Generative AI & LLM Orchestration**
+![Google AI](https://img.shields.io/badge/Google%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+**Applied Generative AI:**
+- 🔸 **LLM Integration** - Orchestrating models via Gemini API, Langflow, and local inference (Ollama)
+- 🔸 **Intelligent Backend** - Developing Python/FastAPI inference endpoints for seamless system integration
+
 ---
 
 ## 🛠️ Technology Stack
@@ -88,6 +90,7 @@ t
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 
 ### **⚙️ Backend Development**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -96,11 +99,15 @@ t
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![AdonisJS](https://img.shields.io/badge/AdonisJS-220052?style=for-the-badge&logo=adonisjs&logoColor=white)
 
 ### **📱 Mobile Development**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![AndroidStudio](https://img.shields.io/badge/Android_Studio-02569B?style=for-the-badge&logo=androidStudio&logoColor=white)
+
 ### **🗄️ Database & Cloud**
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -108,8 +115,10 @@ t
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 
-### **🛠️ Tools & Design**
+### **🛠️ Tools, OS & Design**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -124,20 +133,24 @@ t
   <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
 </div>
 
-### 🔥 **AI/ML Projects**
+### 🔥 **AI & Data Science Projects**
 - 🚀 **Computer Vision Face Recognition System** - Advanced LBP & CNN implementation
 - 🧠 **Deep Learning Image Classifier** - Transfer learning with 95%+ accuracy
 
-### 💻 **Full-Stack Applications**
-- 🌐 **Enterprise Web Applications** - Node.js stack
-- 📱 **Cross-platform Mobile Apps** - Flutter-based solutions
-- ☁️ **Cloud-integrated Systems** - Scalable backend architectures
+### 💻 **Full-Stack & Enterprise Architecture**
+- 🏢 **Indonesia Creative Cities Network (ICCN) Platform** - Engineered robust backend modules (FE Landing, CMS, E-commerce Store) and MedusaJS integration.
+- 🌐 **EventGrid SaaS Application** - Developed and deployed a scalable software-as-a-service architecture on Vercel.
+- 💼 **Mitahudev Digital Portfolio** - Architected a personal brand platform demonstrating robust API workflows.
+- 📱 **Cross-platform Mobile Apps** - Flutter-based solutions spanning multiple industry use cases.
+
+### 🌟 **Awards & Professional Development**
+- 🏅 **Bangkit Academy 2024 Graduate (Distinction)** - Cloud Computing Cohort
+- ☁️ **#JuaraGCP Season 12** - Completed advanced Google Cloud and AI challenges
+- 👨‍💻 **Backend Developer Intern** - Successfully managed backend logic and API services at MagangHub
 
 ---
 
 ## 📊 GitHub Analytics
-
-
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rsydfhmy03&theme=tokyonight&hide_border=true&background=0d1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=ffffff" alt="GitHub Streak"/>
@@ -160,7 +173,6 @@ t
 
 <div align="center">
   
-  <!-- Snake Animation -->
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
   
 </div>
@@ -171,17 +183,18 @@ t
 
 <div align="center">
 
-**Programming Languages**
+**Programming Languages & Backend**
 ![Python](https://img.shields.io/badge/Python-Intermediate-00D9FF?style=flat-square&logo=python)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Intermediate-00D9FF?style=flat-square&logo=javascript)
 ![PHP](https://img.shields.io/badge/PHP-Intermediate-00D9FF?style=flat-square&logo=php)
+![Node.js](https://img.shields.io/badge/Node.js-Intermediate-00D9FF?style=flat-square&logo=node.js)
 ![Java](https://img.shields.io/badge/Java-Intermediate-00D9FF?style=flat-square&logo=java)
 
 **AI/ML Technologies**
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Intermediate-00D9FF?style=flat-square)
 ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-Intermediate-00D9FF?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Intermediate-00D9FF?style=flat-square)
-![Neural Networks](https://img.shields.io/badge/Neural%20Networks-Intermediate-00D9FF?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-Intermediate-00D9FF?style=flat-square)
 
 </div>
 
@@ -222,5 +235,5 @@ t
 <div align="center">
   <i>⭐ From <a href="https://github.com/rsydfhmy03">Fahmy Rosyadi</a> with 💙 & 🤖</i>
   
-  **Made with AI expertise and passion for innovation**
+  **Made with discipline, logic, and passion for scalable engineering**
 </div>
